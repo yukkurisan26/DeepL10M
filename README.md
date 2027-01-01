@@ -24,7 +24,3 @@ Windows 10 Mobile (1709 / Lumia 950) 向けの軽量 Metro 風 DeepL API 翻訳 
   - `Microsoft.NET.Native.Framework.1.7`
   - `Microsoft.NET.Native.Runtime.1.7`
   - `Microsoft.VCLibs.140.00`
-
-## 注意
-
-このリポジトリは **Private** 運用前提です。API キーを含むビルドや設定は公開リポジトリへアップロードしないでください。
