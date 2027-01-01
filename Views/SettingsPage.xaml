@@ -1,0 +1,63 @@
+<Page
+    x:Class="DeepLMetro.Views.SettingsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    RequestedTheme="Light"
+    Background="White">
+
+    <Grid Background="White">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0" Background="{StaticResource DeepLNavyBrush}" Padding="16,12,16,12">
+            <TextBlock Text="設定" FontSize="22" FontWeight="SemiBold" Foreground="White" />
+        </Grid>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel Padding="16,14,16,24">
+                <TextBlock Text="翻訳エンジン" FontSize="14" FontWeight="SemiBold" Foreground="{StaticResource DeepLNavyBrush}" Margin="0,0,0,6" />
+                <ComboBox x:Name="EngineModeBox" HorizontalAlignment="Stretch" Margin="0,0,0,16" SelectionChanged="EngineModeBox_SelectionChanged">
+                    <ComboBoxItem Tag="auto" Content="自動（キーがあれば DeepL API、なければ MyMemory）" />
+                    <ComboBoxItem Tag="deepl" Content="DeepL API のみ" />
+                    <ComboBoxItem Tag="mymemory" Content="キーなし (MyMemory / 500文字まで)" />
+                </ComboBox>
+
+                <TextBlock Text="DeepL API キー (Free / Pro)" FontSize="14" FontWeight="SemiBold" Foreground="{StaticResource DeepLNavyBrush}" Margin="0,0,0,6" />
+                <PasswordBox x:Name="ApiKeyBox" PlaceholderText="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx:fx" Margin="0,0,0,8" />
+                <TextBlock Text="末尾が :fx のキーは DeepL API Free (api-free.deepl.com) として自動判定します。" FontSize="12" Foreground="{StaticResource DeepLMutedBrush}" TextWrapping="Wrap" Margin="0,0,0,10" />
+
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,14">
+                    <Button Content="保存" Background="{StaticResource DeepLNavyBrush}" Foreground="White" Padding="18,7,18,7" Margin="0,0,8,0" Click="SaveKeyButton_Click" />
+                    <Button Content="使用量を確認" Background="{StaticResource DeepLSurfaceBrush}" Foreground="{StaticResource DeepLNavyBrush}" BorderBrush="{StaticResource DeepLBorderBrush}" BorderThickness="1" Padding="14,7,14,7" Margin="0,0,8,0" Click="CheckUsageButton_Click" />
+                    <Button Content="キー消去" Background="{StaticResource DeepLSurfaceBrush}" Foreground="#8E1F1F" BorderBrush="{StaticResource DeepLBorderBrush}" BorderThickness="1" Padding="12,7,12,7" Click="ClearKeyButton_Click" />
+                </StackPanel>
+
+                <Border x:Name="UsageBanner" Background="{StaticResource DeepLSurfaceBrush}" BorderBrush="{StaticResource DeepLBorderBrush}" BorderThickness="1" Padding="10,8,10,8" Margin="0,0,0,18" Visibility="Collapsed">
+                    <TextBlock x:Name="UsageText" FontSize="13" Foreground="{StaticResource DeepLTextBrush}" TextWrapping="Wrap" />
+                </Border>
+
+                <TextBlock Text="語調（DeepL API のみ）" FontSize="14" FontWeight="SemiBold" Foreground="{StaticResource DeepLNavyBrush}" Margin="0,0,0,6" />
+                <ComboBox x:Name="FormalityBox" HorizontalAlignment="Stretch" Margin="0,0,0,18" SelectionChanged="FormalityBox_SelectionChanged">
+                    <ComboBoxItem Tag="default" Content="標準 (default)" />
+                    <ComboBoxItem Tag="more" Content="丁寧 (more)" />
+                    <ComboBoxItem Tag="less" Content="カジュアル (less)" />
+                </ComboBox>
+
+                <Border Background="{StaticResource DeepLSurfaceBrush}" BorderBrush="{StaticResource DeepLBorderBrush}" BorderThickness="1" Padding="12,10,12,10">
+                    <StackPanel>
+                        <TextBlock Text="DeepL API Free キーについて" FontSize="13" FontWeight="SemiBold" Foreground="{StaticResource DeepLNavyBrush}" Margin="0,0,0,4" />
+                        <TextBlock Text="DeepL の公式アカウントを作成すると、月 50 万文字まで無料の API Free キーを取得できます。API キーは端末内のローカル設定のみに保存されます。" FontSize="12" Foreground="{StaticResource DeepLMutedBrush}" TextWrapping="Wrap" />
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+
+    <Page.BottomAppBar>
+        <CommandBar RequestedTheme="Dark" Background="{StaticResource DeepLNavyBrush}" Foreground="White" ClosedDisplayMode="Compact">
+            <AppBarButton Icon="Back" Label="戻る" Click="BackButton_Click" />
+        </CommandBar>
+    </Page.BottomAppBar>
+</Page>

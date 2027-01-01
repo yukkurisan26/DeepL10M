@@ -1,0 +1,14 @@
+<Application
+    x:Class="DeepLMetro.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    RequestedTheme="Light">
+    <Application.Resources>
+        <SolidColorBrush x:Key="DeepLNavyBrush" Color="#0F2B46" />
+        <SolidColorBrush x:Key="DeepLBlueBrush" Color="#006494" />
+        <SolidColorBrush x:Key="DeepLSurfaceBrush" Color="#F4F6F9" />
+        <SolidColorBrush x:Key="DeepLBorderBrush" Color="#D6DEE8" />
+        <SolidColorBrush x:Key="DeepLTextBrush" Color="#111827" />
+        <SolidColorBrush x:Key="DeepLMutedBrush" Color="#5B6778" />
+    </Application.Resources>
+</Application>
