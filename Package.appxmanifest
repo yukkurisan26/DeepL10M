@@ -8,15 +8,15 @@
   <Identity
     Name="DeepLMetro.WP"
     Publisher="CN=C0415FFB-91CC-437B-A96F-855211BF77AD"
-    Version="1.0.0.2" />
+    Version="1.0.0.3" />
 
   <mp:PhoneIdentity
     PhoneProductId="b8c9d4e2-3a1f-4c72-9d61-5e0f8a2b3c4d"
     PhonePublisherId="00000000-0000-0000-0000-000000000000" />
 
   <Properties>
-    <DisplayName>DeepL 翻訳</DisplayName>
-    <PublisherDisplayName>DeepLMetro</PublisherDisplayName>
+    <DisplayName>DeepL10M</DisplayName>
+    <PublisherDisplayName>DeepL10M</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
 
@@ -33,7 +33,7 @@
       Executable="$targetnametoken$.exe"
       EntryPoint="DeepLMetro.App">
       <uap:VisualElements
-        DisplayName="DeepL 翻訳"
+        DisplayName="DeepL10M"
         Square150x150Logo="Assets\Square150x150Logo.png"
         Square44x44Logo="Assets\Square44x44Logo.png"
         Description="DeepL API 対応の Metro 風翻訳クライアント"
@@ -42,7 +42,7 @@
           Wide310x150Logo="Assets\Wide310x150Logo.png"
           Square310x310Logo="Assets\Square310x310Logo.png"
           Square71x71Logo="Assets\Square71x71Logo.png"
-          ShortName="DeepL 翻訳">
+          ShortName="DeepL10M">
           <uap:ShowNameOnTiles>
             <uap:ShowOn Tile="square150x150Logo" />
             <uap:ShowOn Tile="wide310x150Logo" />

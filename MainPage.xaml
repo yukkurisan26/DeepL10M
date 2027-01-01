@@ -20,7 +20,7 @@
             </Grid.ColumnDefinitions>
             <StackPanel Grid.Column="0" Orientation="Horizontal" VerticalAlignment="Center">
                 <TextBlock Text="DeepL" FontSize="22" FontWeight="SemiBold" Foreground="White" />
-                <TextBlock Text="翻訳" FontSize="18" Foreground="#B8D4EA" Margin="8,3,0,0" />
+                <TextBlock Text="10M" FontSize="18" Foreground="#B8D4EA" Margin="2,3,0,0" />
             </StackPanel>
             <Border Grid.Column="1" Background="#1E456B" CornerRadius="2" Padding="8,3,8,3" VerticalAlignment="Center">
                 <TextBlock x:Name="EngineBadgeText" Text="キーなし (MyMemory)" FontSize="11" Foreground="White" />

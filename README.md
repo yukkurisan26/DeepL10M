@@ -1,8 +1,8 @@
-# DeepLMetro (`DeepL 翻訳`)
+# DeepL10M
 
 Windows 10 Mobile (1709 / Lumia 950) 向けの軽量 Metro 風 DeepL API 翻訳 UWP アプリです。
 
-![DeepLMetro on Lumia 950](docs/screenshot.jpg)
+![DeepL10M on Lumia 950](docs/screenshot.jpg)
 
 ## 主な機能
 
